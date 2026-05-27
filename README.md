@@ -38,6 +38,10 @@ O objetivo principal deste desafio foi criar uma instância PostgreSQL no Amazon
 - Teste de conectividade utilizando o usuário *master*.
 - Navegação bem-sucedida pelos *schemas* e tabelas do banco de dados provisionado.
 
+<p align="center">
+  <img src="images/conexao-dbeaver.png" alt="Conexão com DBeaver" width="700">
+</p>
+
 ### 5. Criação de Snapshot Manual
 - Geração de um *snapshot* manual a partir do console do RDS.
 - Criação de um ponto de restauração seguro para fins de backup, migração ou recuperação em caso de erros.
@@ -46,9 +50,17 @@ O objetivo principal deste desafio foi criar uma instância PostgreSQL no Amazon
 - Execução do processo de *restore* utilizando o *snapshot* previamente criado.
 - Provisionamento de uma nova instância baseada no backup, garantindo a continuidade operacional e demonstrando a facilidade de clonagem de ambientes na AWS.
 
+<p align="center">
+  <img src="images/restore-snapshot.png" alt="Restore a partir do Snapshot" width="700">
+</p>
+
 ### 7. Alta Disponibilidade (Multi-AZ) e Failover
 - Configuração de arquitetura Multi-AZ, com instância principal e secundária (*standby*).
 - Observação e validação do comportamento do banco de dados durante um processo de *failover*, confirmando a resiliência do RDS diante de indisponibilidades.
+
+<p align="center">
+  <img src="images/failover.png" alt="Processo de Failover na AWS" width="700">
+</p>
 
 ### 8. Otimização de Custos e Alocação
 - Comparação entre os modelos de alocação **Single-AZ** e **Multi-AZ**.
