@@ -23,36 +23,44 @@ O objetivo principal deste desafio foi criar uma instância PostgreSQL no Amazon
 - Provisionamento de uma instância RDS utilizando a engine **PostgreSQL**.
 - Configuração das credenciais iniciais (usuário *master* e senha).
 - Definição da VPC, opções de armazenamento e tipo de disponibilidade.
+<img width="720" height="488" alt="Tela de storage e conectividade" src="https://github.com/user-attachments/assets/bfc978d1-4741-4881-a1fc-289d06cc466a" />
 
 ### 2. Configuração de Storage, Backup e Conectividade
 - Definição do tipo de armazenamento, capacidade alocada e *autoscaling* de storage.
 - Configuração de janelas de manutenção, rotinas de backup automatizado e retenção de dados.
 - Ajustes de criptografia e acessibilidade.
+<img width="720" height="492" alt="Tela de storage" src="https://github.com/user-attachments/assets/b002e337-bf60-4bba-8314-98fd647f0e22" />
 
 ### 3. Ajuste do Security Group
 - Edição das regras de entrada (*Inbound Rules*) no Security Group vinculado à instância.
 - Liberação do tráfego TCP na porta padrão do PostgreSQL (**5432**) para permitir conexões externas seguras.
+<img width="720" height="490" alt="Edição das regras do Security Group" src="https://github.com/user-attachments/assets/e41dac41-9d38-4334-93af-02a6d185d434" />
 
 ### 4. Conexão Remota via DBeaver
 - Configuração da conexão no DBeaver utilizando o *endpoint* do RDS.
 - Teste de conectividade utilizando o usuário *master*.
 - Navegação bem-sucedida pelos *schemas* e tabelas do banco de dados provisionado.
+<img width="720" height="512" alt="Conexão com DBeaver" src="https://github.com/user-attachments/assets/d7db88f8-c195-41b1-9557-26ba8bc903fc" />
 
 ### 5. Criação de Snapshot Manual
 - Geração de um *snapshot* manual a partir do console do RDS.
 - Criação de um ponto de restauração seguro para fins de backup, migração ou recuperação em caso de erros.
+<img width="720" height="487" alt="Snapshot criada" src="https://github.com/user-attachments/assets/7b6b4d08-384d-4aee-8cc8-44ece44c5bdf" />
 
 ### 6. Restore a partir de Snapshot
 - Execução do processo de *restore* utilizando o *snapshot* previamente criado.
 - Provisionamento de uma nova instância baseada no backup, garantindo a continuidade operacional e demonstrando a facilidade de clonagem de ambientes na AWS.
+<img width="720" height="492" alt="Tela de storage" src="https://github.com/user-attachments/assets/9021ed72-9be1-4ae8-9d80-33750218b415" />
 
 ### 7. Alta Disponibilidade (Multi-AZ) e Failover
 - Configuração de arquitetura Multi-AZ, com instância principal e secundária (*standby*).
 - Observação e validação do comportamento do banco de dados durante um processo de *failover*, confirmando a resiliência do RDS diante de indisponibilidades.
+<img width="720" height="479" alt="failover" src="https://github.com/user-attachments/assets/c788bf8e-d30a-4d73-908e-9db5c00df7e5" />
 
 ### 8. Otimização de Custos e Alocação
 - Comparação entre os modelos de alocação **Single-AZ** e **Multi-AZ**.
 - Estudo sobre o uso de **Reserved Instances** (Instâncias Reservadas) visando previsibilidade e otimização financeira para ambientes de longo prazo.
+<img width="720" height="487" alt="Tela de compra de reserved instance" src="https://github.com/user-attachments/assets/5e68c662-727d-47b2-938a-e68c6950738b" />
 
 ## 🧠 Principais Aprendizados
 - Como provisionar e configurar uma instância PostgreSQL gerenciada pelo Amazon RDS.
