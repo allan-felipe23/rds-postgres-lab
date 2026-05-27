@@ -81,3 +81,8 @@ Profissional em transição de carreira para a área de Cloud Computing com foco
 - AWS Certified Cloud Practitioner
 - AWS Certified Solutions Architect — Associate
 - AWS Certified Developer — Associate
+
+---
+🔗 **Links Úteis**
+- 📖 **Artigo completo:** [Amazon RDS na Prática: Conexão Remota com PostgreSQL, Snapshots e Failover](https://medium.com/@alanborges195/amazon-rds-na-prática-conexão-remota-com-postgresql-snapshots-e-failover-ed715ca88245)
+- 💼 **LinkedIn:** [Allan Borges](https://www.linkedin.com/in/allan-fborges/)
